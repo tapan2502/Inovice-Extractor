@@ -8,10 +8,10 @@
     "packages/types"
   ],
   "scripts": {
-    "build": "npm run -w apps/web build && npm run -w apps/api build",
-    "dev:web": "npm run -w apps/web dev",
-    "dev:api": "npm run -w apps/api dev",
-    "dev": "concurrently -c auto -n web,api \"npm:dev:web\" \"npm:dev:api\"",
+    "build": "node init && npm run -w apps/web build && npm run -w apps/api build",
+    "dev:web": "node init && npm run -w apps/web dev",
+    "dev:api": "node init && npm run -w apps/api dev",
+    "dev": "node init && concurrently -c auto -n web,api \"npm:dev:web\" \"npm:dev:api\"",
     "lint": "eslint . --ext .ts,.tsx"
   },
   "devDependencies": {

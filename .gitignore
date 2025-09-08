@@ -13,11 +13,6 @@ build/
 .vercel/
 
 # Local env files
-.env
-.env.local
-.env.development
-.env.production
-.env.test
 apps/*/.env
 apps/*/.env.local
 
@@ -26,7 +21,6 @@ logs
 *.log
 
 # Editor folders
-.vscode/
 .idea/
 *.swp
 
@@ -35,3 +29,4 @@ logs
 
 # Coverage
 coverage/
+config.bat
